@@ -1,5 +1,12 @@
 # Pi Rex Secure Prompt
 
+> [!WARNING]
+> **Experimental. Rex has no documented masked input mode yet.** The
+> `rex.ui.input` field displays plain text and can appear on multiple connected
+> Rex apps. **Never enter your sudo password in Rex or in Pi chat.** Type
+> `approve` in Rex and enter your password only in the separate masked
+> desktop dialog.
+
 `rex_sudo` lets Pi request approval for one sudo command in Rex. If sudo
 requires authentication, a masked desktop dialog collects the password.
 
